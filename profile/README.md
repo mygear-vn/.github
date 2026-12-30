@@ -16,7 +16,7 @@ Tải model một lần rồi dùng, không cần Internet. Hỏi đáp có trí
 
 Viết bằng Rust và SwiftUI, giấy phép MIT, không thu thập dữ liệu sử dụng. Bản hiện tại là beta kỹ thuật, mới thử trên Mac Apple Silicon.
 
-**[Chạy thử từ mã nguồn](https://github.com/mygear-vn/gearo-for-work#chạy-từ-mã-nguồn)** · [Xem lộ trình](https://github.com/mygear-vn/gearo-for-work/blob/main/ROADMAP.md) · [Báo lỗi](https://github.com/mygear-vn/gearo-for-work/issues) · [Cùng đóng góp](https://github.com/mygear-vn/gearo-for-work/blob/main/CONTRIBUTING.md)
+**[Tải bản dùng thử cho Mac](https://github.com/mygear-vn/gearo-for-work/releases)** · [Chạy từ mã nguồn](https://github.com/mygear-vn/gearo-for-work#chạy-từ-mã-nguồn) · [Xem lộ trình](https://github.com/mygear-vn/gearo-for-work/blob/main/ROADMAP.md) · [Báo lỗi](https://github.com/mygear-vn/gearo-for-work/issues) · [Cùng đóng góp](https://github.com/mygear-vn/gearo-for-work/blob/main/CONTRIBUTING.md)
 
 Có máy Linux hoặc Windows? Kết quả thử trên máy của bạn là thứ chúng tôi đang thiếu nhất.
 
@@ -34,6 +34,6 @@ Có máy Linux hoặc Windows? Kết quả thử trên máy của bạn là th�
 
 MYGEAR builds gaming, workstation and AI computers in Ho Chi Minh City, Vietnam. This is where we open-source our software.
 
-[**Gearo for Work**](https://github.com/mygear-vn/gearo-for-work/blob/main/README.en.md) is an AI assistant that runs entirely on your own computer. Download a model once, then use it offline: cited answers over PDFs, scans and Office files, meeting recordings turned into minutes, and an assistant that organises a folder but asks before every change. Written in Rust and SwiftUI, MIT licensed, no telemetry. It is a technical beta, tested on Apple Silicon Macs so far.
+[**Gearo for Work**](https://github.com/mygear-vn/gearo-for-work/blob/main/README.en.md) is an AI assistant that runs entirely on your own computer. Download a model once, then use it offline: cited answers over PDFs, scans and Office files, meeting recordings turned into minutes, and an assistant that organises a folder but asks before every change. Written in Rust and SwiftUI, MIT licensed, no telemetry. It is a technical beta, tested on Apple Silicon Macs so far. [Download the beta for Mac](https://github.com/mygear-vn/gearo-for-work/releases).
 
 </details>
